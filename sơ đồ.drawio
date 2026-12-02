@@ -1,0 +1,225 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="nK_1nd8cEQ4DF3DJv89Q">
+    <mxGraphModel dx="1269" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontColor=#111827;" value="&lt;b&gt;Sơ đồ kiến trúc: AgriPulse — Nền tảng hỗ trợ canh tác &amp;amp; kinh tế HTX Cà phê (AWS Serverless)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="1150" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aws_cloud" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=14;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=#FAFAFA;verticalAlign=top;align=left;spacingLeft=35;spacingTop=6;fontColor=#232F3E;dashed=0;rounded=1;arcSize=3;" value="&lt;b&gt;AWS Cloud (Region: ap-southeast-1)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="860" width="1140" x="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cloudfront" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#945DF2;gradientDirection=north;fillColor=#5A30B5;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudfront;" value="&lt;b&gt;Amazon CloudFront&lt;/b&gt;&lt;br&gt;Phân phối HTTPS &amp;amp; Cache" vertex="1">
+          <mxGeometry height="60" width="60" x="65" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_bucket" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#60A337;gradientDirection=north;fillColor=#277116;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.s3;" value="&lt;b&gt;Amazon S3 (OAC)&lt;/b&gt;&lt;br&gt;Web tĩnh React/Vite&lt;br&gt;&amp;amp; lưu CSV/GeoJSON" vertex="1">
+          <mxGeometry height="60" width="60" x="65" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="api_gw" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#FF4F8B;gradientDirection=north;fillColor=#BC1356;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.api_gateway;" value="&lt;b&gt;API Gateway (HTTP API)&lt;/b&gt;&lt;br&gt;JWT Authorizer &amp;amp; CORS" vertex="1">
+          <mxGeometry height="68" width="68" x="256" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="cognito" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F54749;gradientDirection=north;fillColor=#C7131F;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cognito;" value="&lt;b&gt;Amazon Cognito&lt;/b&gt;&lt;br&gt;Đăng nhập &amp;amp; JWT" vertex="1">
+          <mxGeometry height="60" width="60" x="260" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_api_box" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#ED7100;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="175" width="220" x="430" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_api" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;AWS Lambda (API Handlers)&lt;/b&gt;&lt;br&gt;Python 3.13 ARM64" vertex="1">
+          <mxGeometry height="60" width="60" x="510" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_api_detail" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FDBA74;fontSize=10;align=left;spacingLeft=6;" value="• /me/* (Hồ sơ, Sổ cái, Giá hòa vốn)&lt;br&gt;• /coop/* (Nhập thay, Import giá, Benchmark)&lt;br&gt;• /public/signals (Thời tiết &amp;amp; Giá)" vertex="1">
+          <mxGeometry height="48" width="196" x="442" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="dynamodb_box" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="190" width="240" x="420" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="dynamodb" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#4D72F3;gradientDirection=north;fillColor=#3334B9;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.dynamodb;" value="&lt;b&gt;Amazon DynamoDB&lt;/b&gt;&lt;br&gt;(On-Demand + Streams)" vertex="1">
+          <mxGeometry height="60" width="60" x="510" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dynamodb_tables" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C4B5FD;fontSize=10;align=left;spacingLeft=6;" value="• CoopMembers, AccountLinks, CropSeasons&lt;br&gt;• FarmEvents (6 nhóm chi phí &amp;amp; sản lượng)&lt;br&gt;• FarmInsights, CoopBenchmarks, PriceSeries&lt;br&gt;• SignalSnapshots (WEATHER &amp;amp; PRICE), DeliveryLogs" vertex="1">
+          <mxGeometry height="70" width="220" x="430" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_bench" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;Lambda: BenchmarkEngine&lt;/b&gt;&lt;br&gt;Phân vị p25/p50/p75&lt;br&gt;(Vụ CLOSED, N &gt;= 10)" vertex="1">
+          <mxGeometry height="60" width="60" x="780" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_econ" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;Lambda: EconomicsEngine&lt;/b&gt;&lt;br&gt;Tính giá hòa vốn&lt;br&gt;(Đầy đủ &amp;amp; Tiền mặt)" vertex="1">
+          <mxGeometry height="60" width="60" x="780" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="scheduler" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#FF4F8B;gradientDirection=north;fillColor=#BC1356;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.eventbridge;" value="&lt;b&gt;EventBridge Scheduler&lt;/b&gt;&lt;br&gt;• 00h,06h,12h,18h: Thời tiết&lt;br&gt;• 06:30: Bản tin nông vụ" vertex="1">
+          <mxGeometry height="60" width="60" x="180" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_weather" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;Lambda: IngestWeather&lt;/b&gt;&lt;br&gt;&lt;b&gt;&amp;amp; DispatchAdvisories&lt;/b&gt;&lt;br&gt;(Mưa &gt;= 35mm + ageBand)" vertex="1">
+          <mxGeometry height="60" width="60" x="180" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_alert" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;Lambda: AlertEvaluator&lt;/b&gt;&lt;br&gt;Kiểm tra giá LIVE&lt;br&gt;vượt priceTarget" vertex="1">
+          <mxGeometry height="60" width="60" x="510" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="sqs_fifo" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#FF4F8B;gradientDirection=north;fillColor=#BC1356;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sqs;" value="&lt;b&gt;Amazon SQS (FIFO)&lt;/b&gt;&lt;br&gt;Chống trùng &amp;amp;&lt;br&gt;điều tiết gửi tin" vertex="1">
+          <mxGeometry height="60" width="60" x="690" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="lambda_notifier" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F78E04;gradientDirection=north;fillColor=#D05C17;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.lambda;" value="&lt;b&gt;Lambda: Notifier&lt;/b&gt;&lt;br&gt;Kiểm tra optIn,&lt;br&gt;giãn cách 1.1s/email" vertex="1">
+          <mxGeometry height="60" width="60" x="860" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="ses" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#F54749;gradientDirection=north;fillColor=#C7131F;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.simple_email_service;" value="&lt;b&gt;Amazon SES&lt;/b&gt;&lt;br&gt;Gửi Email HTML&lt;br&gt;(Sandbox 200/24h)" vertex="1">
+          <mxGeometry height="60" width="60" x="1020" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="cloudwatch" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#FF4F8B;gradientDirection=north;fillColor=#BC1356;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.cloudwatch;" value="&lt;b&gt;Amazon CloudWatch&lt;/b&gt;&lt;br&gt;Logs JSON, 2 Metrics, 4 Alarms" vertex="1">
+          <mxGeometry height="60" width="60" x="980" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sns" parent="aws_cloud" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;gradientColor=#FF4F8B;gradientDirection=north;fillColor=#BC1356;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.sns;" value="&lt;b&gt;Amazon SNS&lt;/b&gt;&lt;br&gt;Cảnh báo lỗi vận hành" vertex="1">
+          <mxGeometry height="60" width="60" x="980" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="dlq_note" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;fontSize=10;fontColor=#991B1B;" value="&lt;b&gt;Ops DLQ &amp;amp; FIFO Email DLQ&lt;/b&gt;&lt;br&gt;Lưu sự kiện lỗi sau khi retry" vertex="1">
+          <mxGeometry height="48" width="170" x="930" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="iam_note" parent="aws_cloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#4B5563;fontSize=10;fontColor=#1F2937;" value="&lt;b&gt;AWS IAM Roles&lt;/b&gt;&lt;br&gt;Quyền tối thiểu tách biệt&lt;br&gt;theo từng Lambda &amp;amp; bảng" vertex="1">
+          <mxGeometry height="58" width="165" x="35" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cf_s3" edge="1" parent="aws_cloud" source="cloudfront" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#277116;fontSize=10;labelBackgroundColor=#FAFAFA;" target="s3_bucket" value="OAC (Origin tĩnh)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_auth" edge="1" parent="aws_cloud" source="cognito" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#C7131F;fontSize=10;labelBackgroundColor=#FAFAFA;" target="api_gw" value="Xác thực JWT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="aws_cloud" source="api_gw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="lambda_api_box" value="4. Định tuyến">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="109" />
+              <mxPoint x="375" y="109" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="aws_cloud" source="lambda_api_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;startArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="dynamodb_box" value="5. Ghi sự kiện / Đọc dữ liệu">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="aws_cloud" source="dynamodb_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#7C3AED;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="lambda_econ" value="6. Stream (CropSeasons)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="365" />
+              <mxPoint x="720" y="365" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6b" edge="1" parent="aws_cloud" source="lambda_econ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#D05C17;fontSize=10;labelBackgroundColor=#FAFAFA;" target="dynamodb_box" value="Ghi FarmInsights">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="455" />
+              <mxPoint x="735" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bench1" edge="1" parent="aws_cloud" source="lambda_api_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;labelBackgroundColor=#FAFAFA;" target="lambda_bench" value="Công bố">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="190" />
+              <mxPoint x="710" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_bench2" edge="1" parent="aws_cloud" source="lambda_bench" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#D05C17;fontSize=10;labelBackgroundColor=#FAFAFA;" target="dynamodb_box" value="Ghi CoopBenchmarks">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="210" />
+              <mxPoint x="690" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="aws_cloud" source="scheduler" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="lambda_weather" value="7. Kích hoạt lịch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_w_db" edge="1" parent="aws_cloud" source="lambda_weather" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;startArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;labelBackgroundColor=#FAFAFA;" target="dynamodb_box" value="Lưu/Đọc WEATHER">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="715" />
+              <mxPoint x="385" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="aws_cloud" source="dynamodb_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#7C3AED;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="lambda_alert" value="8. Stream (PRICE)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9a" edge="1" parent="aws_cloud" source="lambda_weather" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="sqs_fifo" value="9. Đẩy bản tin 06:30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9b" edge="1" parent="aws_cloud" source="lambda_alert" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="sqs_fifo" value="Đẩy cảnh báo giá">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="aws_cloud" source="sqs_fifo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="lambda_notifier" value="10. Đọc FIFO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="aws_cloud" source="lambda_notifier" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="ses" value="11. Gửi">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cw" edge="1" parent="aws_cloud" source="lambda_api_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#BC1356;fontSize=10;labelBackgroundColor=#FAFAFA;" target="cloudwatch" value="Ghi Logs &amp; Metrics">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="90" />
+              <mxPoint x="800" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sns" edge="1" parent="aws_cloud" source="cloudwatch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#BC1356;fontSize=10;labelBackgroundColor=#FAFAFA;" target="sns" value="Alarm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dlq" edge="1" parent="aws_cloud" source="sqs_fifo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;dashed=1;strokeWidth=1.5;strokeColor=#DC2626;fontSize=10;labelBackgroundColor=#FAFAFA;" target="dlq_note" value="Lỗi sau retry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="534" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_iam" edge="1" parent="aws_cloud" source="iam_note" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=none;html=1;dashed=1;strokeWidth=1.2;strokeColor=#6B7280;fontSize=9;labelBackgroundColor=#FAFAFA;" target="lambda_api_box" value="Phân quyền thực thi">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="399" />
+              <mxPoint x="180" y="210" />
+              <mxPoint x="430" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="user_actor" parent="1" style="shape=mxgraph.aws4.client;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#232F3E;strokeColor=none;fontSize=12;fontColor=#111827;" value="&lt;b&gt;Nông dân / Cán bộ HTX&lt;/b&gt;&lt;br&gt;(Trình duyệt Web React)" vertex="1">
+          <mxGeometry height="76" width="78" x="65" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="open_meteo" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontSize=11;fontColor=#0C4A6E;spacingLeft=10;spacingRight=10;" value="&lt;b&gt;Open-Meteo API&lt;/b&gt;&lt;br&gt;(Dự báo mưa &amp;amp; ET0&lt;br&gt;theo cụm Đắk Lắk)" vertex="1">
+          <mxGeometry height="105" width="170" x="25" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="gmail_actor" parent="1" style="shape=mxgraph.aws4.email;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;fillColor=#232F3E;strokeColor=none;fontSize=12;fontColor=#111827;" value="&lt;b&gt;Hộp thư Gmail&lt;/b&gt;&lt;br&gt;(Bản tin 06:30 &amp;amp;&lt;br&gt;Cảnh báo giá mục tiêu)" vertex="1">
+          <mxGeometry height="60" width="78" x="1475" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="user_actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" target="cloudfront" value="1. Tải Web tĩnh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="user_actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="cognito" value="2. Đăng nhập">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="104" y="425" />
+              <mxPoint x="480" y="425" />
+              <mxPoint x="480" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="user_actor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FAFAFA;" target="api_gw" value="3. Gọi API + JWT">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="175" />
+              <mxPoint x="180" y="255" />
+              <mxPoint x="485" y="255" />
+              <mxPoint x="485" y="189" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_meteo" edge="1" parent="1" source="open_meteo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;startArrow=classic;html=1;strokeWidth=1.5;strokeColor=#0284C7;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" target="lambda_weather" value="Lấy dự báo 4 ngày">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="ses" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;endArrow=classic;html=1;strokeWidth=1.5;strokeColor=#1F2937;fontSize=10;fontStyle=1;labelBackgroundColor=#FFFFFF;" target="gmail_actor" value="12. Email tới nông dân">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
